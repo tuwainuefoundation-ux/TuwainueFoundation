@@ -1,53 +1,42 @@
 document.addEventListener("DOMContentLoaded", () => {
+  const menuButton = document.querySelector(".menu-btn");
+  const navLinks = document.querySelector(".nav-links");
 
-    // =========================
-    // MOBILE MENU TOGGLE
-    // =========================
-    const menuBtn = document.querySelector(".menu-btn");
-    const navLinks = document.querySelector(".nav-links");
+  if (menuButton && navLinks) {
+    menuButton.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+      menuButton.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+      menuButton.textContent = isOpen ? "×" : "☰";
+    });
 
-    if (menuBtn && navLinks) {
-        menuBtn.addEventListener("click", () => {
-            navLinks.classList.toggle("active");
-        });
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation menu");
+        menuButton.textContent = "☰";
+      });
+    });
 
-        // close menu when link clicked
-        document.querySelectorAll(".nav-links a").forEach(link => {
-            link.addEventListener("click", () => {
-                navLinks.classList.remove("active");
-            });
-        });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        navLinks.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation menu");
+        menuButton.textContent = "☰";
+      }
+    });
+  }
+
+  const header = document.querySelector(".site-header");
+  const updateHeader = () => {
+    if (header) {
+      header.style.boxShadow = window.scrollY > 20
+        ? "0 5px 24px rgba(8, 40, 25, .10)"
+        : "none";
     }
-
-    // =========================
-    // SMOOTH SCROLL FIX (optional extra control)
-    // =========================
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            const target = document.querySelector(this.getAttribute("href"));
-
-            if (target) {
-                e.preventDefault();
-                target.scrollIntoView({
-                    behavior: "smooth"
-                });
-            }
-        });
-    });
-
-    // =========================
-    // NAVBAR SHADOW ON SCROLL
-    // =========================
-    const navbar = document.querySelector(".navbar");
-
-    window.addEventListener("scroll", () => {
-        if (navbar) {
-            if (window.scrollY > 50) {
-                navbar.style.boxShadow = "0 4px 20px rgba(0,0,0,0.15)";
-            } else {
-                navbar.style.boxShadow = "0 3px 15px rgba(0,0,0,0.08)";
-            }
-        }
-    });
-
+  };
+  updateHeader();
+  window.addEventListener("scroll", updateHeader, { passive: true });
 });
