@@ -1,202 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Tuwainue Foundation</title>
-
-<meta name="description" content="Tuwainue Foundation empowers communities through education, youth empowerment, women support and environmental conservation in Tanzania.">
-
-<!-- FONT -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b6b3a">
+  <meta name="description" content="Tuwainue Foundation is committed to empowering communities in Tanzania through education, youth empowerment, women's development and environmental conservation.">
+  <title>Tuwainue Foundation | Empowering Communities</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Tuwainue Foundation home">
+        <img src="image/logo.png" alt="Tuwainue Foundation logo">
+        <span>Tuwainue <strong>Foundation</strong></span>
+      </a>
+      <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Who We Are</a></li>
+        <li><a href="#programs">Our Focus</a></li>
+        <li><a href="#vision">Our Vision</a></li>
+        <li><a class="nav-cta" href="#contact">Get Involved</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<!-- ================= NAVBAR ================= -->
-<header>
-<nav class="navbar">
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light">Together, we can make a difference</p>
+        <h1>Empowering Communities.<br><span>Transforming Lives.</span></h1>
+        <p class="hero-copy">We are committed to building stronger communities through education, youth empowerment, women's development and environmental conservation.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#about">Discover Our Work</a>
+          <a class="button button-outline" href="#contact">Partner With Us</a>
+        </div>
+        <p class="hero-location">Working towards a brighter future for communities in Tanzania.</p>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to learn about us"><span></span></a>
+    </section>
 
-<div class="logo">
-    <img src="images/logo.png" alt="Tuwainue Foundation ">
-</div>
+    <section class="intro section-space" id="about">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow">Who we are</p>
+          <h2>Creating opportunities.<br><span>Changing lives.</span></h2>
+        </div>
+        <div class="intro-copy">
+          <p class="lead">Tuwainue Foundation is a non-profit organization dedicated to improving lives through education, empowerment and community development.</p>
+          <p>We believe every person deserves the opportunity to learn, grow and contribute to a better society. Through community-focused initiatives, we work towards a future where people can reach their potential.</p>
+          <a class="text-link" href="#programs">Explore our areas of focus <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
 
-<div class="menu-btn">☰</div>
+    <section class="focus-section section-space" id="programs">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">What drives us</p>
+          <h2>Our areas of <span>focus</span></h2>
+          <p>We focus on practical initiatives that support people and strengthen communities.</p>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">01</div>
+            <h3>Education</h3>
+            <p>Supporting students and promoting access to better learning opportunities.</p>
+          </article>
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">02</div>
+            <h3>Youth Empowerment</h3>
+            <p>Encouraging young people through skills development and entrepreneurship support.</p>
+          </article>
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">03</div>
+            <h3>Women Support</h3>
+            <p>Promoting women's social and economic empowerment in our communities.</p>
+          </article>
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">04</div>
+            <h3>Environment</h3>
+            <p>Encouraging environmental awareness, tree planting and conservation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<ul class="nav-links">
+    <section class="vision-section section-space" id="vision">
+      <div class="container vision-grid">
+        <div class="vision-mark" aria-hidden="true"><span>TOGETHER</span><strong>WE<br>RISE</strong></div>
+        <div class="vision-copy">
+          <p class="eyebrow light">Our vision</p>
+          <h2>A society where <span>everyone</span> has the opportunity to thrive.</h2>
+          <p>Our vision is to build a society where every individual has equal opportunities to succeed, thrive and live a dignified life through access to education, resources and empowerment programs.</p>
+          <a class="button button-gold" href="#contact">Be Part of the Change</a>
+        </div>
+      </div>
+    </section>
 
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#mission">Mission</a></li>
-<li><a href="#vision">Vision</a></li>
-<li><a href="#programs">Programs</a></li>
-<li><a href="#gallery">Gallery</a></li>
-<li><a href="#video">Videos</a></li>
-<li><a href="#contact">Contact</a></li>
+    <section class="contact-strip section-space" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">Get involved</p>
+          <h2>Let's create lasting change <span>together.</span></h2>
+          <p>Interested in volunteering, partnering with us or learning more about our work? Get in touch.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-green" href="mailto:tuwainuefoundation@gmail.com">Send Us an Email</a>
+          <a class="contact-phone" href="https://wa.me/255712183282" target="_blank" rel="noopener">WhatsApp: +255 712 183 282</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-</ul>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home">
+        <img src="image/logo.png" alt="">
+        <span>Tuwainue <strong>Foundation</strong></span>
+      </a>
+      <p>Empowering communities. Transforming lives.</p>
+      <p class="copyright">© <span id="year">2026</span> Tuwainue Foundation. All rights reserved.</p>
+    </div>
+  </footer>
 
-</nav>
-</header>
-
-<!-- ================= HERO ================= -->
-<section id="home" class="hero">
-
-<div class="hero-content">
-
-<h1>Empowering Communities. Transforming Lives.</h1>
-
-<p>
-We are committed to education, youth empowerment,
-women development and environmental conservation.
-</p>
-
-<a href="#about" class="btn">Learn More</a>
-<a href="#contact" class="btn btn2">Donate Now</a>
-
-</div>
-
-</section>
-
-<!-- ================= ABOUT ================= -->
-<section id="about" class="section">
-
-<h2>About Us</h2>
-
-<p>
-Tuwainue Foundation is a non-profit organization dedicated to improving lives through education, empowerment and community development.
-</p>
-
-</section>
-
-<!-- ================= MISSION ================= -->
-<section id="mission" class="section">
-
-<h2>Our Mission</h2>
-
-<p>
-Our mission is to empower communities through education, skills development, youth empowerment, women support, and environmental conservation initiatives that create sustainable impact in Tanzania.
-</p>
-
-</section>
-
-<!-- ================= VISION ================= -->
-<section id="vision" class="section">
-
-<h2>Our Vision</h2>
-
-<p>
-Our vision is to build a society where every individual has equal opportunities to succeed, thrive, and live a dignified life through access to education, resources, and empowerment programs.
-</p>
-
-</section>
-
-<!-- ================= PROGRAMS ================= -->
-<section id="programs" class="section">
-
-<h2>Our Programs</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>Education</h3>
-<p>Supporting students and improving learning environments.</p>
-</div>
-
-<div class="card">
-<h3>Youth Empowerment</h3>
-<p>Training youth with skills and entrepreneurship support.</p>
-</div>
-
-<div class="card">
-<h3>Women Support</h3>
-<p>Empowering women economically and socially.</p>
-</div>
-
-<div class="card">
-<h3>Environment</h3>
-<p>Tree planting and environmental conservation projects.</p>
-</div>
-
-</div>
-
-</section>
-
-<!-- ================= GALLERY ================= -->
-<section id="gallery" class="section">
-
-<h2>Gallery</h2>
-
-<div class="cards">
-
-<div class="card">
-<img src="images/photo1.jpg" style="width:100%;border-radius:10px;">
-<p>Community Work</p>
-</div>
-
-<div class="card">
-<img src="images/photo2.jpg" style="width:100%;border-radius:10px;">
-<p>Education Support</p>
-</div>
-
-<div class="card">
-<img src="images/photo3.jpg" style="width:100%;border-radius:10px;">
-<p>Youth Programs</p>
-</div>
-
-<div class="card">
-<img src="images/photo4.jpg" style="width:100%;border-radius:10px;">
-<p>Environment Work</p>
-</div>
-
-</div>
-
-</section>
-
-<!-- ================= VIDEO ================= -->
-<section id="video" class="section">
-
-<h2>Our Impact Videos</h2>
-
-<video width="100%" controls>
-  <source src="videos/impact.mp4" type="video/mp4">
-</video>
-
-<br><br>
-
-<video width="100%" controls>
-  <source src="videos/impact2.mp4" type="video/mp4">
-</video>
-
-</section>
-
-<!-- ================= CONTACT ================= -->
-<section id="contact" class="section contact">
-
-<h2>Contact Us</h2>
-
-<p>📞 +255 712 183 282</p>
-<p>📧 tuwainuefoundation@gmail.com</p>
-
-<a href="mailto:tuwainuefoundation@gmail.com" class="btn">Send Email</a>
-
-</section>
-
-<!-- ================= FOOTER ================= -->
-<footer>
-
-<p>© 2026 Tuwainue Foundation. All Rights Reserved.</p>
-
-</footer>
-
-<!-- FLOAT BUTTONS -->
-<a href="https://wa.me/255712183282" class="whatsapp">WhatsApp</a>
-<a href="#contact" class="donate">Donate</a>
-
+  <a class="whatsapp-float" href="https://wa.me/255712183282" target="_blank" rel="noopener" aria-label="Chat with Tuwainue Foundation on WhatsApp">WhatsApp</a>
+  <script src="script.js"></script>
 </body>
 </html>
