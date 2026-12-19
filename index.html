@@ -115,13 +115,21 @@
           <h2>Help us make<br><em>lasting change.</em></h2>
           <p>Your contribution helps Tuwainue Foundation support communities and advance opportunities for those who need them. You can support our work through the bank account below.</p>
         </div>
-        <div class="support-account">
-          <span class="support-label">BANK TRANSFER DETAILS</span>
-          <div class="account-row"><span>Beneficiary</span><strong>Tuwainue Foundation</strong></div>
-          <div class="account-row"><span>Bank name</span><strong>Tanzania Commercial Bank</strong></div>
-          <div class="account-row"><span>Account number</span><strong class="account-number">183405000002</strong></div>
-          <button class="copy-account-btn" type="button" data-copy-account="183405000002"><span aria-hidden="true">▢</span> Copy Account Number</button>
-          <p class="copy-account-status" role="status" aria-live="polite"></p>
+        <div class="support-account support-account-locked">
+          <div class="bank-details-prompt">
+            <span class="support-label">SUPPORT TUWAINUE FOUNDATION</span>
+            <h3>Bank transfer details</h3>
+            <p>Tap below to view our official bank account information.</p>
+            <button class="reveal-account-btn" type="button" aria-expanded="false" aria-controls="bank-details-panel">View Bank Details <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="bank-details-panel" id="bank-details-panel" hidden>
+            <span class="support-label">BANK TRANSFER DETAILS</span>
+            <div class="account-row"><span>Beneficiary</span><strong>Tuwainue Foundation</strong></div>
+            <div class="account-row"><span>Bank name</span><strong>Tanzania Commercial Bank</strong></div>
+            <div class="account-row"><span>Account number</span><strong class="account-number">183405000002</strong></div>
+            <button class="copy-account-btn" type="button" data-copy-account="183405000002"><span aria-hidden="true">▢</span> Copy Account Number</button>
+            <p class="copy-account-status" role="status" aria-live="polite"></p>
+          </div>
         </div>
       </div>
     </section>
