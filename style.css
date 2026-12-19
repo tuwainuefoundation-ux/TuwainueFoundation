@@ -301,3 +301,27 @@ img,video{display:block;max-width:100%}
 .copy-account-btn:hover{background:var(--deep);transform:translateY(-1px);box-shadow:0 7px 18px rgba(7,61,43,.16)}
 .copy-account-btn:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
 .copy-account-status{min-height:18px;margin-top:8px;color:var(--green);font-size:11px;text-align:center}
+
+
+/* Bank details are revealed only when a visitor requests them */
+.bank-details-prompt h3{
+  margin:0 0 9px;
+  color:#193b2b;
+  font:800 22px/1.25 'Manrope',sans-serif;
+}
+.bank-details-prompt>p{
+  margin:0 0 22px;
+  color:#68766d;
+  font-size:13px;
+}
+.reveal-account-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:18px;
+  width:100%;padding:14px 18px;
+  border:0;border-radius:9px;background:var(--green);color:#fff;
+  font:700 12px 'DM Sans',sans-serif;cursor:pointer;
+  transition:background .2s,transform .2s,box-shadow .2s;
+}
+.reveal-account-btn:hover{background:var(--deep);transform:translateY(-1px);box-shadow:0 7px 18px rgba(7,61,43,.16)}
+.reveal-account-btn:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.bank-details-panel[hidden]{display:none}
+.bank-details-panel .support-label{margin-top:2px}
