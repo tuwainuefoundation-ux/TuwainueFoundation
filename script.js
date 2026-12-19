@@ -38,6 +38,39 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+
+  const copyAccountButton = document.querySelector(".copy-account-btn");
+  const copyAccountStatus = document.querySelector(".copy-account-status");
+
+  if (copyAccountButton) {
+    copyAccountButton.addEventListener("click", async () => {
+      const accountNumber = copyAccountButton.dataset.copyAccount;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(accountNumber);
+        } else {
+          const temporaryInput = document.createElement("textarea");
+          temporaryInput.value = accountNumber;
+          temporaryInput.setAttribute("readonly", "");
+          temporaryInput.style.position = "absolute";
+          temporaryInput.style.left = "-9999px";
+          document.body.appendChild(temporaryInput);
+          temporaryInput.select();
+          const copied = document.execCommand("copy");
+          temporaryInput.remove();
+          if (!copied) throw new Error("Copy command failed");
+        }
+        copyAccountButton.textContent = "✓ Copied";
+        if (copyAccountStatus) copyAccountStatus.textContent = "Account number copied successfully.";
+        window.setTimeout(() => {
+          copyAccountButton.innerHTML = '<span aria-hidden="true">▢</span> Copy Account Number';
+        }, 2200);
+      } catch (error) {
+        if (copyAccountStatus) copyAccountStatus.textContent = "Unable to copy automatically. Please select and copy the account number above.";
+      }
+    });
+  }
+
   const header = document.querySelector(".site-header");
   const updateHeader = () => {
     if (header) {
