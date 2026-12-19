@@ -1,3 +1,12 @@
+// Remove the ChatGPT referral tag from the address bar without changing other URL parts.
+(() => {
+  const currentUrl = new URL(window.location.href);
+  if (currentUrl.searchParams.get("utm_source") === "chatgpt.com") {
+    currentUrl.searchParams.delete("utm_source");
+    window.history.replaceState(null, "", currentUrl.pathname + currentUrl.search + currentUrl.hash);
+  }
+})();
+
 document.addEventListener("DOMContentLoaded", () => {
   const menuButton = document.querySelector(".menu-btn");
   const navLinks = document.querySelector(".nav-links");
