@@ -39,6 +39,20 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
 
+  const revealAccountButton = document.querySelector(".reveal-account-btn");
+  const bankDetailsPanel = document.querySelector("#bank-details-panel");
+
+  if (revealAccountButton && bankDetailsPanel) {
+    revealAccountButton.addEventListener("click", () => {
+      bankDetailsPanel.hidden = false;
+      revealAccountButton.setAttribute("aria-expanded", "true");
+      revealAccountButton.textContent = "Bank Details Shown";
+      revealAccountButton.disabled = true;
+      revealAccountButton.style.opacity = "0.75";
+      revealAccountButton.style.cursor = "default";
+    });
+  }
+
   const copyAccountButton = document.querySelector(".copy-account-btn");
   const copyAccountStatus = document.querySelector(".copy-account-status");
 
