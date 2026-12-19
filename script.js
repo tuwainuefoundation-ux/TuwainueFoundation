@@ -44,12 +44,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (revealAccountButton && bankDetailsPanel) {
     revealAccountButton.addEventListener("click", () => {
-      bankDetailsPanel.hidden = false;
-      revealAccountButton.setAttribute("aria-expanded", "true");
-      revealAccountButton.textContent = "Bank Details Shown";
-      revealAccountButton.disabled = true;
-      revealAccountButton.style.opacity = "0.75";
-      revealAccountButton.style.cursor = "default";
+      const isCurrentlyHidden = bankDetailsPanel.hidden;
+      bankDetailsPanel.hidden = !isCurrentlyHidden;
+      revealAccountButton.setAttribute("aria-expanded", String(isCurrentlyHidden));
+      revealAccountButton.innerHTML = isCurrentlyHidden
+        ? 'Hide Bank Details <span aria-hidden="true">↑</span>'
+        : 'View Bank Details <span aria-hidden="true">→</span>';
     });
   }
 
