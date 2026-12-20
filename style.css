@@ -396,3 +396,8 @@ img,video{display:block;max-width:100%}
 .gallery-photo .gallery-caption h3{max-width:560px}
 .gallery-photo .gallery-caption{max-width:100%}
 @media(max-width:700px){.gallery-photo .gallery-caption p{font-size:10px;line-height:1.5}}
+
+
+/* Foundation logo markers in the history and legal identity cards */
+.history-grid .history-logo{display:block;width:42px;height:42px;object-fit:contain;margin:0 0 15px}
+.history-grid .objective-card h3{margin-top:0}
