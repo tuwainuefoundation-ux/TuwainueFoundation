@@ -96,3 +96,41 @@ document.addEventListener("DOMContentLoaded", () => {
   updateHeader();
   window.addEventListener("scroll", updateHeader, { passive: true });
 });
+
+// Accessible scroll-reveal motion for page sections and content cards.
+document.addEventListener("DOMContentLoaded", () => {
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduceMotion || !("IntersectionObserver" in window)) return;
+
+  const revealSelectors = [
+    ".intro-grid", ".purpose-card", ".section-heading", ".program-card",
+    ".objective-card", ".commitment-intro", ".sdg-card", ".dira-panel",
+    ".leader-card", ".support-copy", ".support-account", ".gallery-item",
+    ".video-inner > div", ".video-list video", ".video-caption",
+    ".legal-document-card", ".contact-grid > div"
+  ];
+
+  const revealItems = document.querySelectorAll(revealSelectors.join(","));
+  if (!revealItems.length) return;
+
+  revealItems.forEach((item, index) => {
+    item.classList.add("reveal-on-scroll");
+    const siblings = item.parentElement ? Array.from(item.parentElement.children).filter(
+      child => child.matches(revealSelectors.join(","))
+    ) : [];
+    const siblingIndex = siblings.indexOf(item);
+    item.style.setProperty("--reveal-delay", siblingIndex > 0 ? Math.min(siblingIndex * 90, 360) + "ms" : "0ms");
+  });
+
+  document.documentElement.classList.add("motion-ready");
+  const observer = new IntersectionObserver((entries, currentObserver) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        currentObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+
+  revealItems.forEach(item => observer.observe(item));
+});
