@@ -73,6 +73,7 @@ img,video{display:block;max-width:100%}
 .video-inner>div:first-child>p{margin-top:18px;color:var(--muted);font-size:13px;max-width:330px}
 .video-list{display:grid;grid-template-columns:1fr 1fr;gap:13px}
 .video-list video{width:100%;aspect-ratio:4/3;background:#17231d;object-fit:cover}
+.video-caption{grid-column:1/-1;color:var(--muted);font-size:13px;line-height:1.7;padding:13px 16px;border-left:3px solid var(--green);background:var(--paper)}
 .contact-section{background:#092f23;color:white}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:center}
 .contact-grid h2{font-size:clamp(39px,4.5vw,55px)}
