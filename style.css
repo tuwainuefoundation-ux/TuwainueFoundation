@@ -376,3 +376,17 @@ img,video{display:block;max-width:100%}
 @media(max-width:900px){.objectives-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sdg-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.objectives-grid{grid-template-columns:1fr 1fr;gap:9px}.objective-card{padding:19px 16px;min-height:0}.objective-card h3{font-size:14px}.sdg-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.sdg-card{padding:17px 14px;min-height:155px}.sdg-card h3{font-size:13px}.commitment-intro{margin-top:62px}.dira-panel{margin-top:58px;padding:27px 20px}.dira-pillars{grid-template-columns:1fr}.dira-pillars .dira-foundation{grid-column:auto}}
 @media(max-width:390px){.objectives-grid{grid-template-columns:1fr}.sdg-grid{grid-template-columns:1fr 1fr}.sdg-card{min-height:165px}}
+
+
+/* Tuwainue community visit photographs */
+.gallery-photo{background:#10251c}
+.gallery-photo::before{background:transparent}
+.gallery-photo::after{
+  inset:0;width:auto;height:auto;right:0;top:0;border:0;border-radius:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.08) 20%,rgba(0,0,0,.78) 100%);
+}
+.gallery-photo>img{
+  position:absolute;inset:0;z-index:-3;width:100%;height:100%;
+  object-fit:cover;object-position:center;
+}
+.gallery-photo .gallery-caption,.gallery-photo .gallery-number{z-index:1}
